@@ -1,30 +1,23 @@
-Similar to telephone links.
+Geographic coordinates are as simple as the latitude + longitude.
 
 ## Example
 
 ```plain
-# Send an SMS/MMS to a number
-sms:+18005551212
-
-# Send an SMS/MMS to a number with pre-filled message.
-sms:+18005551212:This%20is%20my%20text%20message.
-
-# FaceTime Video
-facetime:+18005551212
-facetime:me@icloud.com
-
-# FaceTime Audio
-facetime-audio:+18005551212
-facetime-audio:me@icloud.com
+geo:47.603363,-122.330417
 ```
 
-## See also…
-
-* [CSS-Tricks: iPhone Calling and Texting Links](https://css-tricks.com/snippets/html/iphone-calling-and-texting-links/)
-* [Apple URL Scheme Reference: SMS Links](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/SMSLinks/SMSLinks.html#//apple_ref/doc/uid/TP40007899-CH7-SW1)
-* [Apple URL Scheme Reference: FaceTime Links](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/FacetimeLinks/FacetimeLinks.html#//apple_ref/doc/uid/TP40007899-CH2-SW1)
-* [Android: Common Intents](https://developer.android.com/guide/components/intents-common#Messaging)
+Services like [Apple Maps](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html#//apple_ref/doc/uid/TP40007899-CH5-SW1) and [Google Maps](https://developers.google.com/maps/documentation/maps-static/intro) have more thorough implementations with more options.
 
 ----
 
-![](https://qr.ryanparman.com/qr.png?size=300&body=sms:+18005551212:This%20is%20my%20text%20message.)
+## Geo
+
+![](https://qr.ryanparman.com/qr.png?size=300&body=geo:47.603363,-122.330417)
+
+## Apple Maps
+
+![](https://qr.ryanparman.com/qr.png?size=300&body=https%3A%2F%2Fmaps.apple.com%2F%3Faddress%3D400%2520Broad%2520St%2C%2520Seattle%2C%2520WA%2520%252098109%2C%2520United%2520States%26auid%3D17457489312301189071%26ll%3D47.620521%2C-122.349293%26lsp%3D9902%26q%3DSpace%2520Needle)
+
+## Google Maps
+
+![](https://qr.ryanparman.com/qr.png?size=300&body=https%3A%2F%2Fmaps.google.com%2F%3Faddress%3D400%2520Broad%2520St%2C%2520Seattle%2C%2520WA%2520%252098109%2C%2520United%2520States%26auid%3D17457489312301189071%26ll%3D47.620521%2C-122.349293%26lsp%3D9902%26q%3DSpace%2520Needle)
