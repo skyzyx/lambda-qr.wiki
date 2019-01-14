@@ -9,4 +9,4 @@ url:ryanparman.com
 
 ----
 
-![](https://qr.ryanparman.com/qr.png?size=300&body=urlto%3Aryanparman.com)
+![](https://qr.ryanparman.com/qr.png?size=300&body=url%3Aryanparman.com)
