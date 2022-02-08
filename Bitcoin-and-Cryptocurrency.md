@@ -1,7 +1,7 @@
 ## Example
 
 ```plain
-bitcoin:ABCD1234?amount=1
+bitcoin:ABCD1234?amount=1&label=label&message=message
 ```
 
 ```plain
