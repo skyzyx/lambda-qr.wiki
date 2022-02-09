@@ -6,6 +6,7 @@
 * [[ Google Play Store ]]
 * [[ iTunes and App Store ]]
 * [[ Maps and Geo Coordinates ]]
+* [[ Payments ]]
 * [[ Plain Text ]]
 * [[ Skype, WhatsApp, Telegram ]]
 * [[ SMS, MMS, and FaceTime ]]
