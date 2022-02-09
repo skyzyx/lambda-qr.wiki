@@ -19,6 +19,7 @@
 * [[ Payments ]]
 * [[ Paypal | Payments ]]
 * [[ Plain Text ]]
+* [[ Podcasts ]]
 * [[ Skype | Skype, WhatsApp, Telegram ]]
 * [[ SMS | SMS, MMS, and FaceTime ]]
 * [[ Telegram | Skype, WhatsApp, Telegram ]]
