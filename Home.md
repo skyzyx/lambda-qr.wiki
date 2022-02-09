@@ -1,9 +1,11 @@
 # Data Formatting
 
 * [[ App Store | iTunes and App Store ]]
+* [[ Bitcoin | Bitcoin and Cryptocurrency ]]
 * [[ Calendar Event ]]
 * [[ Contact Information (MECARD) ]]
 * [[ Contact Information (vCard) ]]
+* [[ Cryptocurrency | Bitcoin and Cryptocurrency ]]
 * [[ Email ]]
 * [[ FaceTime | SMS, MMS, and FaceTime ]]
 * [[ Geo Coordinates | Maps and Geo Coordinates ]]
