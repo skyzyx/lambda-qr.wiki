@@ -8,6 +8,12 @@ DTEND:20180831T070000Z
 END:VEVENT
 ```
 
+If there's a URL to an `.ics` file, you can facilitate a subscription by replacing the `https` with `webcal`.
+
+```
+webcal://SuscribeLinkForTheCalendar
+```
+
 ## See also…
 
 * [iCalendar](https://en.wikipedia.org/wiki/ICalendar) (`.ics`)
