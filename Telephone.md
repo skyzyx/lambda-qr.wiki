@@ -5,6 +5,7 @@ Standard `tel:` links should work here. You should generally use the most comple
 ```plain
 # U.S. Directory assistance
 tel:+18005551212
+telprompt:+18005551212
 ```
 
 ## See also…
