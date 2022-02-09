@@ -16,4 +16,4 @@ telprompt:+18005551212
 
 ----
 
-![](https://qr.ryanparman.com/qr.png?size=300&body=tel:+18005551212)
+![](https://qr.ryanparman.com/qr.png?size=300&body=telprompt:+18005551212)
