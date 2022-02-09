@@ -1,3 +1,4 @@
+* [[ Bitcoin and Cryptocurrency ]]
 * [[ Calendar Event ]]
 * [[ Contact Information (MECARD) ]]
 * [[ Contact Information (vCard) ]]
