@@ -12,10 +12,12 @@ sms:+18005551212:This%20is%20my%20text%20message.
 # FaceTime Video
 facetime:+18005551212
 facetime:me@icloud.com
+facetime-prompt:+18005551212
 
 # FaceTime Audio
 facetime-audio:+18005551212
 facetime-audio:me@icloud.com
+facetime-audio-prompt:+18005551212
 ```
 
 ## See also…
