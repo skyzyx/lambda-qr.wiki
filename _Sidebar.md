@@ -8,6 +8,7 @@
 * [[ Maps and Geo Coordinates ]]
 * [[ Payments ]]
 * [[ Plain Text ]]
+* [[ Podcasts ]]
 * [[ Skype, WhatsApp, Telegram ]]
 * [[ SMS, MMS, and FaceTime ]]
 * [[ Telephone ]]
