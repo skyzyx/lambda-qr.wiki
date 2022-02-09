@@ -3,14 +3,27 @@ Geographic coordinates are as simple as the latitude + longitude.
 ## Example
 
 ```plain
+# Basic
 geo:47.603363,-122.330417
+
+# Location
+comgooglemaps://?center=center&mapmode=mapmode&views=views&zoom=zoom
+https://maps.apple.com/?ll=50.894967,4.341626
+
+# Search
+comgooglemaps://?q=q&center=center&mapmode=mapmode&views=views&zoom=zoom
+https://maps.apple.com/?q=Mexican+Restaurant&sll=50.894967,4.341626&z=10&t=s
+
+# Directions
+comgooglemaps://?saddr=saddr&daddr=daddr&directionsmode=directionsmode
+https://maps.apple.com/?saddr=San+Jose&daddr=San+Francisco&dirflg=r
 ```
 
-Services like [Apple Maps](https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html#//apple_ref/doc/uid/TP40007899-CH5-SW1) and [Google Maps](https://developers.google.com/maps/documentation/maps-static/intro) have more thorough implementations with more options.
-
+* https://developers.google.com/maps/documentation/maps-static/intro
 * https://developers.google.com/maps/documentation/urls/ios-urlscheme
 * https://developers.google.com/maps/documentation/urls/get-started
 * https://developer.apple.com/documentation/snapshots/create_a_maps_web_snapshot
+* https://developer.apple.com/library/archive/featuredarticles/iPhoneURLScheme_Reference/MapLinks/MapLinks.html#//apple_ref/doc/uid/TP40007899-CH5-SW1
 
 ----
 
